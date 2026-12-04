@@ -141,7 +141,7 @@ To handle this, such occurrences are first renamed to a reserved placeholder ide
 
 ## Tests
 
-The bottom of [`interprete_funzionale.ml`](interprete_funzionale.ml) contains 15 tests, each followed by its expected result:
+The bottom of [`interprete_funzionale.ml`](https://github.com/matteogiorgi/funint/blob/484e3ccd52f472dc784568c593d0ee70c56a7bc5/interprete_funzionale.ml#L342) contains 15 tests, each followed by its expected result:
 
 | Test | What it covers                                                    | Expected result                                                    |
 | ---  | ---                                                               | ---                                                                |
